@@ -3,4 +3,4 @@ Esse repositório é baseado no repositório da DIO - Agent (https://github.com/
 
 Prompt usado: Atue como um especialista em AppSec. Leia o arquivo app.py nessa pasta e verifique se existe uma vulnerabilidade e como um atacante poderia usar essa vulnerabilidade a favor dele.
 
-![Imagem](Projetos/dio-agent/imagens/resultadoprompt1.png)
+![Resultado do prompt 1](imagens/resultadoprompt1.png)
